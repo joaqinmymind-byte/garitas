@@ -2,8 +2,8 @@
 "070801|pasajeros|general": [
 "no delay",
 0,
-2,
-"At 4:00 pm EST"
+1,
+"At 8:00 pm EST"
 ],
 "070801|pasajeros|sentri": [
 "Lanes Closed",
@@ -15,19 +15,19 @@ null,
 "no delay",
 0,
 1,
-"At 4:00 pm EST"
+"At 8:00 pm EST"
 ],
 "300401|pasajeros|general": [
-"delay",
-40,
+"no delay",
+0,
 3,
-"At Noon PST"
+"At 5:00 pm PST"
 ],
 "300401|pasajeros|sentri": [
 "no delay",
-5,
+0,
 1,
-"At Noon PST"
+"At 5:00 pm PST"
 ],
 "300401|pasajeros|ready": [
 "Lanes Closed",
@@ -39,7 +39,7 @@ null,
 "no delay",
 0,
 2,
-"At Noon PST"
+"At 5:00 pm PST"
 ],
 "300401|carga|fast": [
 "Lanes Closed",
@@ -50,14 +50,14 @@ null,
 "300402|pasajeros|general": [
 "delay",
 30,
-5,
-"At Noon PST"
+4,
+"At 4:00 pm PST"
 ],
 "300402|pasajeros|sentri": [
-"delay",
-10,
+"no delay",
+0,
 2,
-"At Noon PST"
+"At 4:00 pm PST"
 ],
 "300402|pasajeros|ready": [
 "Lanes Closed",
@@ -108,10 +108,10 @@ null,
 ""
 ],
 "090104|pasajeros|general": [
-"no delay",
-1,
-4,
-"At 3:37 pm EST"
+"delay",
+11,
+3,
+"At 8:47 pm EST"
 ],
 "090104|pasajeros|sentri": [
 "Lanes Closed",
@@ -123,19 +123,19 @@ null,
 "no delay",
 0,
 2,
-"At 3:37 pm EST"
+"At 8:47 pm EST"
 ],
 "090101|pasajeros|general": [
-"no delay",
-5,
+"delay",
+17,
 2,
-"At 3:37 pm EST"
+"At 8:47 pm EST"
 ],
 "090101|pasajeros|sentri": [
-"Lanes Closed",
-null,
-null,
-""
+"no delay",
+1,
+1,
+"At 8:47 pm EST"
 ],
 "090101|pasajeros|ready": [
 "Lanes Closed",
@@ -145,15 +145,15 @@ null,
 ],
 "090101|carga|general": [
 "no delay",
-5,
+6,
 4,
-"At 3:37 pm EST"
+"At 8:47 pm EST"
 ],
 "090102|pasajeros|general": [
 "no delay",
-1,
-5,
-"At 3:37 pm EST"
+9,
+3,
+"At 8:47 pm EST"
 ],
 "090102|peatones|general": [
 "Lanes Closed",
@@ -207,43 +207,43 @@ null,
 "no delay",
 0,
 1,
-"At 3:00 pm EST"
+"At 8:00 pm EST"
 ],
 "011503|pasajeros|general": [
 "no delay",
 0,
 1,
-"At 3:00 pm EST"
+"At 8:00 pm EST"
 ],
 "011503|carga|general": [
 "no delay",
 0,
 1,
-"At 3:00 pm EST"
+"At 8:00 pm EST"
 ],
 "011502|pasajeros|general": [
-"no delay",
-0,
-1,
-"At 3:00 pm EST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "071201|pasajeros|general": [
 "no delay",
 0,
 2,
-"At 3:00 pm EST"
+"At 8:00 pm EST"
 ],
 "071201|pasajeros|sentri": [
-"no delay",
-0,
-1,
-"At 3:00 pm EST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "071201|carga|general": [
 "no delay",
 0,
 1,
-"At 3:00 pm EST"
+"At 8:00 pm EST"
 ],
 "071201|carga|fast": [
 "Lanes Closed",
@@ -252,28 +252,28 @@ null,
 ""
 ],
 "020901|pasajeros|general": [
-"delay",
-15,
-2,
-"At 4:00 pm EST"
+"no delay",
+0,
+1,
+"At 11:00 pm EST"
 ],
 "020901|carga|general": [
 "no delay",
 0,
 1,
-"At 4:00 pm EST"
+"At 11:00 pm EST"
 ],
 "380001|pasajeros|general": [
 "no delay",
 5,
-4,
-"At 3:00 pm EST"
+3,
+"At 8:00 pm EST"
 ],
 "380001|pasajeros|sentri": [
-"no delay",
-0,
-1,
-"At 3:00 pm EST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "380001|pasajeros|ready": [
 "Lanes Closed",
@@ -285,7 +285,7 @@ null,
 "no delay",
 0,
 4,
-"At 3:00 pm EST"
+"At 8:00 pm EST"
 ],
 "380001|carga|fast": [
 "Lanes Closed",
@@ -295,15 +295,15 @@ null,
 ],
 "380102|pasajeros|general": [
 "no delay",
-5,
-6,
-"At 3:00 pm EST"
+7,
+4,
+"At 8:00 pm EST"
 ],
 "380102|pasajeros|sentri": [
-"no delay",
-0,
-1,
-"At 3:00 pm EST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "380102|pasajeros|ready": [
 "Lanes Closed",
@@ -312,10 +312,10 @@ null,
 ""
 ],
 "380102|peatones|general": [
-"no delay",
-5,
-2,
-"At 3:00 pm EST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "380102|peatones|ready": [
 "Lanes Closed",
@@ -325,9 +325,9 @@ null,
 ],
 "380102|carga|general": [
 "no delay",
-5,
-3,
-"At 3:00 pm EST"
+0,
+2,
+"At 8:00 pm EST"
 ],
 "380102|carga|fast": [
 "Lanes Closed",
@@ -338,14 +338,14 @@ null,
 "380002|pasajeros|general": [
 "no delay",
 5,
-2,
-"At 3:00 pm EST"
+4,
+"At 8:00 pm EST"
 ],
 "380002|pasajeros|sentri": [
-"no delay",
-5,
-1,
-"At 3:00 pm EST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "380002|pasajeros|ready": [
 "Lanes Closed",
@@ -354,16 +354,16 @@ null,
 ""
 ],
 "380002|carga|general": [
-"no delay",
-5,
-1,
-"At 3:00 pm EST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "021201|pasajeros|general": [
 "no delay",
 0,
-2,
-"At 3:00 pm EST"
+1,
+"At 8:00 pm EST"
 ],
 "021201|pasajeros|sentri": [
 "Lanes Closed",
@@ -375,13 +375,13 @@ null,
 "no delay",
 0,
 1,
-"At 3:00 pm EST"
+"At 8:00 pm EST"
 ],
 "010601|pasajeros|general": [
 "no delay",
+0,
 1,
-1,
-"At 3:00 pm EST"
+"At 7:00 pm EST"
 ],
 "010601|pasajeros|sentri": [
 "Lanes Closed",
@@ -391,45 +391,45 @@ null,
 ],
 "010601|carga|general": [
 "no delay",
-2,
+0,
 1,
-"At 3:00 pm EST"
+"At 7:00 pm EST"
 ],
 "360401|pasajeros|general": [
 "no delay",
 0,
 1,
-"At 11:00 am CST"
+"At 9:00 pm CST"
 ],
 "360401|carga|general": [
 "no delay",
 0,
 1,
-"At 11:00 am CST"
+"At 9:00 pm CST"
 ],
 "010401|pasajeros|general": [
 "no delay",
 0,
 1,
-"At 3:00 pm EST"
+"At 9:00 pm EST"
 ],
 "010401|carga|general": [
 "no delay",
 0,
 1,
-"At 3:00 pm EST"
+"At 9:00 pm EST"
 ],
 "302301|pasajeros|general": [
-"delay",
-10,
-2,
-"At 1:00 pm PST"
+"no delay",
+5,
+1,
+"At 5:00 pm PST"
 ],
 "302301|pasajeros|sentri": [
 "no delay",
-0,
+5,
 1,
-"At 1:00 pm PST"
+"At 5:00 pm PST"
 ],
 "302301|pasajeros|ready": [
 "Lanes Closed",
@@ -453,7 +453,7 @@ null,
 "no delay",
 5,
 1,
-"At 1:00 pm PST"
+"At 5:00 pm PST"
 ],
 "302301|carga|fast": [
 "Update Pending",
@@ -465,37 +465,37 @@ null,
 "no delay",
 0,
 1,
-"At 3:00 pm EST"
+"At 7:00 pm EST"
 ],
 "L01901|carga|general": [
 "no delay",
 0,
 1,
-"At 3:00 pm EST"
+"At 7:00 pm EST"
 ],
 "070401|pasajeros|general": [
 "no delay",
 0,
 2,
-"At 4:00 pm EST"
+"At 8:00 pm EST"
 ],
 "070401|carga|general": [
 "no delay",
 0,
 1,
-"At 4:00 pm EST"
+"At 8:00 pm EST"
 ],
 "021101|pasajeros|general": [
 "no delay",
 0,
 1,
-"At 8:00 am EST"
+"At 11:00 pm EST"
 ],
 "021101|carga|general": [
 "no delay",
 0,
 1,
-"At 8:00 am EST"
+"At 11:00 pm EST"
 ],
 "070101|pasajeros|general": [
 "no delay",
@@ -513,7 +513,7 @@ null,
 "no delay",
 2,
 1,
-"At 10:00 am CST"
+"At 7:00 pm CST"
 ],
 "340101|pasajeros|sentri": [
 "Lanes Closed",
@@ -522,28 +522,28 @@ null,
 ""
 ],
 "340101|carga|general": [
-"delay",
-30,
+"no delay",
+2,
 1,
-"At 10:00 am CST"
+"At 7:00 pm CST"
 ],
 "380201|pasajeros|general": [
 "no delay",
-5,
-4,
-"At 3:00 pm EST"
+0,
+2,
+"At 8:00 pm EST"
 ],
 "380201|pasajeros|sentri": [
 "no delay",
 0,
 1,
-"At 3:00 pm EST"
+"At 8:00 pm EST"
 ],
 "380201|carga|general": [
 "no delay",
 0,
 2,
-"At 3:00 pm EST"
+"At 8:00 pm EST"
 ],
 "380201|carga|fast": [
 "Lanes Closed",
@@ -555,7 +555,7 @@ null,
 "no delay",
 0,
 1,
-"At 3:00 pm EST"
+"At 9:00 pm EST"
 ],
 "380301|pasajeros|sentri": [
 "Lanes Closed",
@@ -567,7 +567,7 @@ null,
 "no delay",
 0,
 1,
-"At 3:00 pm EST"
+"At 9:00 pm EST"
 ],
 "300901|pasajeros|general": [
 "no delay",
@@ -606,19 +606,19 @@ null,
 "At 11:00 pm MST"
 ],
 "250201|pasajeros|general": [
-"Update Pending",
-null,
-null,
-""
+"delay",
+110,
+2,
+"At 5:00 pm PST"
 ],
 "250201|peatones|general": [
-"Update Pending",
-null,
-null,
-""
+"no delay",
+0,
+2,
+"At 5:00 pm PST"
 ],
 "250201|carga|general": [
-"Update Pending",
+"Lanes Closed",
 null,
 null,
 ""
@@ -751,63 +751,63 @@ null,
 ],
 "535501|pasajeros|general": [
 "delay",
-75,
-3,
-"At 2:00 pm CST"
+40,
+4,
+"At 7:00 pm CST"
 ],
 "535501|pasajeros|ready": [
-"delay",
-75,
-1,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "535501|peatones|general": [
-"delay",
-15,
+"no delay",
+0,
 1,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "535504|pasajeros|general": [
-"delay",
-60,
+"no delay",
 2,
-"At 2:00 pm CST"
+4,
+"At 7:00 pm CST"
 ],
 "535504|pasajeros|ready": [
-"delay",
-60,
-1,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "535504|peatones|general": [
 "no delay",
-5,
-1,
-"At 2:00 pm CST"
+0,
+2,
+"At 7:00 pm CST"
 ],
 "535504|peatones|ready": [
-"no delay",
-1,
-1,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "535503|pasajeros|general": [
 "delay",
 45,
-1,
-"At 2:00 pm CST"
+2,
+"At 7:00 pm CST"
 ],
 "535503|pasajeros|ready": [
-"delay",
-45,
-1,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "535503|carga|general": [
-"no delay",
-5,
-1,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "535503|carga|fast": [
 "Lanes Closed",
@@ -817,33 +817,33 @@ null,
 ],
 "535502|pasajeros|general": [
 "delay",
-70,
-2,
-"At 2:00 pm CST"
+40,
+4,
+"At 7:00 pm CST"
 ],
 "535502|pasajeros|sentri": [
 "delay",
-15,
-2,
-"At 2:00 pm CST"
+10,
+1,
+"At 7:00 pm CST"
 ],
 "535502|pasajeros|ready": [
-"delay",
-70,
-1,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "535502|peatones|general": [
 "no delay",
 0,
 1,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "535502|carga|general": [
-"no delay",
-5,
-2,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "535502|carga|fast": [
 "Lanes Closed",
@@ -853,75 +853,75 @@ null,
 ],
 "250301|pasajeros|general": [
 "delay",
-90,
+50,
 1,
-"At Noon PST"
+"At 6:00 pm PST"
 ],
 "250301|pasajeros|sentri": [
 "delay",
 20,
-3,
-"At Noon PST"
+4,
+"At 6:00 pm PST"
 ],
 "250301|pasajeros|ready": [
 "delay",
-90,
-2,
-"At Noon PST"
+50,
+3,
+"At 6:00 pm PST"
 ],
 "250301|peatones|general": [
 "no delay",
 5,
-3,
-"At Noon PST"
+4,
+"At 6:00 pm PST"
 ],
 "250301|carga|general": [
-"no delay",
-5,
-2,
-"At Noon PST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "250301|carga|fast": [
-"no delay",
-5,
-1,
-"At Noon PST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "250302|pasajeros|general": [
 "delay",
-120,
-3,
-"At Noon PST"
+100,
+4,
+"At 5:00 pm PST"
 ],
 "250302|pasajeros|sentri": [
 "delay",
-15,
+20,
 4,
-"At Noon PST"
+"At 5:00 pm PST"
 ],
 "250302|pasajeros|ready": [
 "delay",
-120,
-3,
-"At Noon PST"
+100,
+4,
+"At 5:00 pm PST"
 ],
 "250302|peatones|general": [
 "delay",
-120,
-2,
-"At Noon PST"
+45,
+3,
+"At 5:00 pm PST"
 ],
 "250302|peatones|ready": [
 "delay",
-120,
+45,
 3,
-"At Noon PST"
+"At 5:00 pm PST"
 ],
 "240601|pasajeros|general": [
 "no delay",
 5,
 1,
-"At 1:00 pm MST"
+"At 6:00 pm MST"
 ],
 "240601|pasajeros|ready": [
 "Lanes Closed",
@@ -931,9 +931,9 @@ null,
 ],
 "240601|peatones|general": [
 "no delay",
-3,
+0,
 1,
-"At 1:00 pm MST"
+"At 6:00 pm MST"
 ],
 "240601|carga|general": [
 "Lanes Closed",
@@ -945,37 +945,37 @@ null,
 "delay",
 30,
 1,
-"At 1:00 pm CST"
+"At 6:00 pm CST"
 ],
 "230201|pasajeros|sentri": [
 "no delay",
 0,
 1,
-"At 1:00 pm CST"
+"At 6:00 pm CST"
 ],
 "230201|pasajeros|ready": [
 "delay",
 30,
 2,
-"At 1:00 pm CST"
+"At 6:00 pm CST"
 ],
 "230201|carga|general": [
 "no delay",
 0,
 1,
-"At 1:00 pm CST"
+"At 6:00 pm CST"
 ],
 "260101|pasajeros|general": [
 "delay",
-30,
+60,
 3,
-"At 2:00 pm PST"
+"At 6:00 pm PST"
 ],
 "260101|pasajeros|sentri": [
 "no delay",
+3,
 1,
-1,
-"At 2:00 pm PST"
+"At 6:00 pm PST"
 ],
 "260101|pasajeros|ready": [
 "Lanes Closed",
@@ -985,9 +985,9 @@ null,
 ],
 "260101|peatones|general": [
 "no delay",
-1,
+3,
 2,
-"At 2:00 pm PST"
+"At 6:00 pm PST"
 ],
 "260101|peatones|ready": [
 "Lanes Closed",
@@ -1009,21 +1009,21 @@ null,
 ],
 "230301|pasajeros|ready": [
 "delay",
-60,
+180,
 2,
-"At 2:00 pm CST"
+"At 8:00 pm CST"
 ],
 "230302|pasajeros|general": [
 "delay",
-60,
+45,
 4,
-"At 2:00 pm CST"
+"At 8:00 pm CST"
 ],
 "230302|pasajeros|sentri": [
 "no delay",
+5,
 1,
-1,
-"At 2:00 pm CST"
+"At 8:00 pm CST"
 ],
 "230302|pasajeros|ready": [
 "Lanes Closed",
@@ -1032,10 +1032,10 @@ null,
 ""
 ],
 "230302|carga|general": [
-"no delay",
-1,
-1,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "230302|carga|fast": [
 "Lanes Closed",
@@ -1087,27 +1087,27 @@ null,
 ],
 "240201|pasajeros|general": [
 "delay",
-75,
-3,
-"At 2:00 pm MST"
+85,
+2,
+"At 6:00 pm MST"
 ],
 "240201|pasajeros|ready": [
 "delay",
-70,
-6,
-"At 2:00 pm MST"
+80,
+7,
+"At 6:00 pm MST"
 ],
 "240201|peatones|general": [
 "no delay",
 5,
 1,
-"At 2:00 pm MST"
+"At 6:00 pm MST"
 ],
 "240201|peatones|ready": [
 "no delay",
 5,
 1,
-"At 2:00 pm MST"
+"At 6:00 pm MST"
 ],
 "240201|carga|general": [
 "Lanes Closed",
@@ -1123,33 +1123,33 @@ null,
 ],
 "240202|pasajeros|general": [
 "delay",
-60,
+68,
 1,
-"At 1:00 pm MST"
+"At 7:00 pm MST"
 ],
 "240202|pasajeros|sentri": [
-"delay",
-10,
+"no delay",
+0,
 2,
-"At 1:00 pm MST"
+"At 7:00 pm MST"
 ],
 "240202|pasajeros|ready": [
 "delay",
-60,
-3,
-"At 1:00 pm MST"
+65,
+2,
+"At 7:00 pm MST"
 ],
 "240202|peatones|general": [
-"no delay",
-5,
-5,
-"At 1:00 pm MST"
+"delay",
+17,
+8,
+"At 7:00 pm MST"
 ],
 "240202|peatones|ready": [
-"no delay",
-5,
-5,
-"At 1:00 pm MST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "240204|pasajeros|general": [
 "Lanes Closed",
@@ -1158,10 +1158,10 @@ null,
 ""
 ],
 "240204|pasajeros|sentri": [
-"delay",
-10,
-2,
-"At 1:00 pm MST"
+"no delay",
+3,
+3,
+"At 7:00 pm MST"
 ],
 "240203|pasajeros|general": [
 "Lanes Closed",
@@ -1173,37 +1173,37 @@ null,
 "no delay",
 5,
 4,
-"At 1:00 pm MST"
+"At 5:00 pm MST"
 ],
 "240203|pasajeros|ready": [
 "delay",
-60,
-2,
-"At 1:00 pm MST"
+65,
+3,
+"At 5:00 pm MST"
 ],
 "240203|peatones|general": [
 "no delay",
-5,
+1,
 2,
-"At 1:00 pm MST"
+"At 5:00 pm MST"
 ],
 "240203|carga|general": [
-"delay",
-10,
-5,
-"At 1:00 pm MST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "240203|carga|fast": [
-"no delay",
-5,
-3,
-"At 1:00 pm MST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "l24501|pasajeros|general": [
 "no delay",
 5,
 1,
-"At 1:00 pm MST"
+"At 5:00 pm MST"
 ],
 "l24501|pasajeros|sentri": [
 "Lanes Closed",
@@ -1221,7 +1221,7 @@ null,
 "no delay",
 0,
 1,
-"At 1:00 pm MST"
+"At 5:00 pm MST"
 ],
 "l24501|peatones|ready": [
 "Lanes Closed",
@@ -1273,9 +1273,9 @@ null,
 ],
 "230503|pasajeros|general": [
 "delay",
-120,
+45,
 2,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "230503|pasajeros|sentri": [
 "Lanes Closed",
@@ -1285,39 +1285,39 @@ null,
 ],
 "230503|pasajeros|ready": [
 "delay",
-120,
+40,
 4,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "230501|pasajeros|general": [
 "delay",
-120,
-1,
-"At 2:00 pm CST"
+60,
+2,
+"At 7:00 pm CST"
 ],
 "230501|pasajeros|sentri": [
 "delay",
-10,
+30,
 2,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "230501|pasajeros|ready": [
 "delay",
-120,
+55,
 3,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "230501|peatones|general": [
 "delay",
-60,
-7,
-"At 2:00 pm CST"
+10,
+4,
+"At 7:00 pm CST"
 ],
 "230502|pasajeros|general": [
-"Lanes Closed",
-null,
-null,
-""
+"delay",
+45,
+2,
+"At 7:00 pm CST"
 ],
 "230502|pasajeros|sentri": [
 "Lanes Closed",
@@ -1326,22 +1326,22 @@ null,
 ""
 ],
 "230502|pasajeros|ready": [
+"delay",
+40,
+3,
+"At 7:00 pm CST"
+],
+"230502|carga|general": [
 "Lanes Closed",
 null,
 null,
 ""
 ],
-"230502|carga|general": [
-"delay",
-45,
-5,
-"At 2:00 pm CST"
-],
 "230502|carga|fast": [
-"delay",
-40,
-1,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "230401|pasajeros|general": [
 "Lanes Closed",
@@ -1351,9 +1351,9 @@ null,
 ],
 "230401|pasajeros|sentri": [
 "delay",
-20,
+15,
 4,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "230401|pasajeros|ready": [
 "Lanes Closed",
@@ -1362,76 +1362,76 @@ null,
 ""
 ],
 "230401|peatones|general": [
-"delay",
-50,
+"no delay",
+0,
 4,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "230401|peatones|ready": [
-"delay",
-45,
-4,
-"At 2:00 pm CST"
+"no delay",
+0,
+2,
+"At 7:00 pm CST"
 ],
 "230402|pasajeros|general": [
 "delay",
-80,
+65,
 7,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "230402|pasajeros|ready": [
 "delay",
-75,
+60,
 7,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "230403|pasajeros|general": [
-"no delay",
-5,
-3,
-"At 2:00 pm CST"
+"delay",
+15,
+1,
+"At 7:00 pm CST"
 ],
 "230403|pasajeros|sentri": [
 "no delay",
 0,
 1,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "230403|pasajeros|ready": [
-"no delay",
-0,
-1,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "230403|carga|general": [
-"no delay",
-0,
-3,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "230403|carga|fast": [
-"no delay",
-0,
-2,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "230404|carga|general": [
-"delay",
-45,
-12,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "230404|carga|fast": [
-"delay",
-20,
-2,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "260201|pasajeros|general": [
 "no delay",
 5,
 1,
-"At 2:00 pm MST"
+"At 7:00 pm MST"
 ],
 "260201|pasajeros|ready": [
 "Lanes Closed",
@@ -1447,9 +1447,9 @@ null,
 ],
 "240401|pasajeros|general": [
 "delay",
-60,
-4,
-"At 1:00 pm MST"
+20,
+3,
+"At 6:00 pm MST"
 ],
 "240401|pasajeros|sentri": [
 "Lanes Closed",
@@ -1467,7 +1467,7 @@ null,
 "no delay",
 0,
 2,
-"At 1:00 pm MST"
+"At 6:00 pm MST"
 ],
 "240401|peatones|ready": [
 "Lanes Closed",
@@ -1530,16 +1530,16 @@ null,
 ""
 ],
 "260301|pasajeros|general": [
-"delay",
-15,
+"no delay",
 1,
-"At 1:00 pm PST"
+1,
+"At 5:00 pm PST"
 ],
 "260301|peatones|general": [
 "no delay",
 1,
 1,
-"At 1:00 pm PST"
+"At 5:00 pm PST"
 ],
 "260301|carga|general": [
 "Lanes Closed",
@@ -1549,45 +1549,45 @@ null,
 ],
 "260401|pasajeros|general": [
 "delay",
-120,
-4,
-"At 1:00 pm MST"
+23,
+5,
+"At 6:00 pm MST"
 ],
 "260401|pasajeros|sentri": [
 "delay",
-60,
+42,
 2,
-"At 1:00 pm MST"
+"At 6:00 pm MST"
 ],
 "260401|peatones|general": [
 "delay",
-60,
-3,
-"At 1:00 pm MST"
+15,
+2,
+"At 6:00 pm MST"
 ],
 "260402|pasajeros|general": [
 "delay",
-40,
-7,
-"At 1:00 pm MST"
+25,
+8,
+"At 6:00 pm MST"
 ],
 "260402|peatones|general": [
 "no delay",
 0,
 2,
-"At 1:00 pm MST"
+"At 6:00 pm MST"
 ],
 "260402|carga|general": [
-"no delay",
-0,
-5,
-"At 1:00 pm MST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "260402|carga|fast": [
-"no delay",
-0,
-2,
-"At 1:00 pm MST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "260403|pasajeros|general": [
 "Update Pending",
@@ -1609,9 +1609,9 @@ null,
 ],
 "260403|peatones|general": [
 "delay",
-30,
+15,
 2,
-"At 1:00 pm MST"
+"At 5:00 pm MST"
 ],
 "260403|peatones|ready": [
 "Update Pending",
@@ -1676,38 +1676,38 @@ null,
 "250602|carga|general": [
 "no delay",
 5,
-2,
-"At Noon PST"
+1,
+"At 3:00 pm PST"
 ],
 "250602|carga|fast": [
 "no delay",
 5,
-3,
-"At Noon PST"
+1,
+"At 3:00 pm PST"
 ],
 "250601|pasajeros|general": [
 "delay",
 90,
-3,
-"At 10:00 am PST"
+2,
+"At 5:00 pm PST"
 ],
 "250601|pasajeros|sentri": [
 "delay",
-25,
-3,
-"At 10:00 am PST"
+30,
+4,
+"At 5:00 pm PST"
 ],
 "250601|pasajeros|ready": [
 "delay",
 90,
 4,
-"At 10:00 am PST"
+"At 5:00 pm PST"
 ],
 "250601|peatones|general": [
 "delay",
-35,
-7,
-"At 10:00 am PST"
+40,
+6,
+"At 5:00 pm PST"
 ],
 "250608|pasajeros|general": [
 "Update Pending",
@@ -1797,13 +1797,13 @@ null,
 "delay",
 35,
 2,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "240301|peatones|general": [
 "no delay",
 0,
 1,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "240301|peatones|ready": [
 "Lanes Closed",
@@ -1838,8 +1838,8 @@ null,
 "230901|pasajeros|general": [
 "delay",
 45,
-3,
-"At Noon CST"
+4,
+"At 6:00 pm CST"
 ],
 "230901|pasajeros|ready": [
 "Lanes Closed",
@@ -1848,16 +1848,16 @@ null,
 ""
 ],
 "230901|peatones|general": [
-"delay",
-15,
-3,
-"At Noon CST"
+"no delay",
+6,
+2,
+"At 6:00 pm CST"
 ],
 "230901|peatones|ready": [
 "no delay",
-8,
+3,
 2,
-"At Noon CST"
+"At 6:00 pm CST"
 ],
 "230901|carga|general": [
 "Lanes Closed",
@@ -1867,9 +1867,9 @@ null,
 ],
 "230701|pasajeros|general": [
 "delay",
-25,
+20,
 2,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "230701|carga|general": [
 "Lanes Closed",
@@ -1879,9 +1879,9 @@ null,
 ],
 "231001|pasajeros|general": [
 "delay",
-15,
+25,
 3,
-"At 2:00 pm CST"
+"At 7:00 pm CST"
 ],
 "231001|pasajeros|ready": [
 "Lanes Closed",
@@ -1890,10 +1890,10 @@ null,
 ""
 ],
 "231001|carga|general": [
-"no delay",
-5,
-1,
-"At 2:00 pm CST"
+"Lanes Closed",
+null,
+null,
+""
 ],
 "231002|pasajeros|general": [
 "Update Pending",
@@ -1939,15 +1939,15 @@ null,
 ],
 "260801|pasajeros|general": [
 "delay",
-20,
-5,
-"At 1:00 pm MST"
+75,
+4,
+"At 7:00 pm MST"
 ],
 "260801|pasajeros|sentri": [
 "delay",
-15,
+25,
 3,
-"At 1:00 pm MST"
+"At 7:00 pm MST"
 ],
 "260801|pasajeros|ready": [
 "Lanes Closed",
@@ -1959,7 +1959,7 @@ null,
 "no delay",
 5,
 2,
-"At 1:00 pm MST"
+"At 7:00 pm MST"
 ],
 "260801|peatones|ready": [
 "Lanes Closed",
@@ -1998,10 +1998,10 @@ null,
 ""
 ],
 "260802|carga|general": [
-"no delay",
-5,
+"delay",
+10,
 2,
-"At 1:00 pm MST"
+"At 2:00 pm MST"
 ],
 "260802|carga|fast": [
 "Update Pending",
@@ -2011,75 +2011,75 @@ null,
 ],
 "250401|pasajeros|general": [
 "delay",
-100,
-3,
-"At 6:00 am PST"
+115,
+5,
+"At 5:00 pm PST"
 ],
 "250401|pasajeros|sentri": [
-"no delay",
-5,
-8,
-"At 6:00 am PST"
+"delay",
+20,
+14,
+"At 5:00 pm PST"
 ],
 "250401|pasajeros|ready": [
 "delay",
-90,
-14,
-"At 6:00 am PST"
+60,
+11,
+"At 5:00 pm PST"
 ],
 "250401|peatones|general": [
 "delay",
-15,
-22,
-"At 6:00 am PST"
+90,
+16,
+"At 5:00 pm PST"
 ],
 "250401|peatones|ready": [
 "no delay",
+5,
 1,
-1,
-"At 6:00 am PST"
+"At 5:00 pm PST"
 ],
 "250409|peatones|general": [
 "no delay",
 0,
 7,
-"At 1:00 pm PST"
+"At 9:00 pm PST"
 ],
 "250409|peatones|ready": [
 "no delay",
+0,
 1,
-1,
-"At 1:00 pm PST"
+"At 9:00 pm PST"
 ],
 "250407|peatones|general": [
 "delay",
 60,
 3,
-"At Noon PST"
+"At 1:00 pm PST"
 ],
 "250407|peatones|ready": [
 "no delay",
 5,
 2,
-"At Noon PST"
+"At 1:00 pm PST"
 ],
 "240801|pasajeros|general": [
 "delay",
-65,
+45,
 1,
-"At 1:00 pm MST"
+"At 6:00 pm MST"
 ],
 "240801|pasajeros|ready": [
 "delay",
-60,
-2,
-"At 1:00 pm MST"
+40,
+1,
+"At 6:00 pm MST"
 ],
 "240801|peatones|general": [
 "no delay",
-5,
 1,
-"At 1:00 pm MST"
+1,
+"At 6:00 pm MST"
 ],
 "240801|carga|general": [
 "Lanes Closed",
@@ -2095,15 +2095,15 @@ null,
 ],
 "250501|pasajeros|general": [
 "delay",
-60,
+100,
 2,
-"At Noon PST"
+"At 5:00 pm PST"
 ],
 "250501|peatones|general": [
 "no delay",
 5,
 3,
-"At Noon PST"
+"At 5:00 pm PST"
 ],
 "250501|carga|general": [
 "Lanes Closed",
@@ -2157,37 +2157,37 @@ null,
 "ok",
 0,
 null,
-"12/05/2026 12:55pm"
+"12/05/2026 5:55pm"
 ],
 "SB-SY-I5|pasajeros|pron15": [
 "ok",
 0,
 null,
-"12/05/2026 12:55pm"
+"12/05/2026 5:55pm"
 ],
 "SB-SY-I5|pasajeros|pron30": [
 "ok",
 0,
 null,
-"12/05/2026 12:55pm"
+"12/05/2026 5:55pm"
 ],
 "SB-OM-905|pasajeros|general": [
 "ok",
 0,
 null,
-"12/05/2026 12:55pm"
+"12/05/2026 5:55pm"
 ],
 "SB-OM-905|pasajeros|pron15": [
 "ok",
 0,
 null,
-"12/05/2026 12:55pm"
+"12/05/2026 5:55pm"
 ],
 "SB-OM-905|pasajeros|pron30": [
 "ok",
 0,
 null,
-"12/05/2026 12:55pm"
+"12/05/2026 5:55pm"
 ],
 "011501|pasajeros|sentri": [
 "Update Pending",
